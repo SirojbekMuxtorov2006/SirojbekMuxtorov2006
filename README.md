@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Waving Hero Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:ff5722,100:ff9800&height=210&section=header&text=Sirojbek%20Muxtorov&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Engineer%20%E2%80%A2%20Python%20Backend%20Developer&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Sirojbek Muxtorov Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:ff5722,100:ff9800&height=210&section=header&text=Sirojbek%20Muxtorov&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Engineer%20%E2%80%A2%20Python%20%20&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Sirojbek Muxtorov Banner" />
 
 <!-- Animated Typing Subtitle -->
 <a href="https://github.com/SirojbekMuxtorov2006">
